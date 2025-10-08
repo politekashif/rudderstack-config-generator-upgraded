@@ -2,7 +2,6 @@
   "name": "rudder-web",
   "version": "0.1.0",
   "private": true,
-  "_comment": "RudderStack Config Generator - A self-hosted control plane for RudderStack data pipeline configuration",
   "dependencies": {
     "@ant-design/icons": "^4.0.0",
     "@types/flat": "^5.0.2",
@@ -28,7 +27,7 @@
     "mobx": "^5.13.0",
     "mobx-react": "^6.1.1",
     "moment": "^2.24.0",
-    "sass": "^1.32.0", // MODIFIED: Replaced node-sass with sass for Node.js v24 compatibility
+    "sass": "^1.32.0",
     "query-string": "^6.8.2",
     "raw.macro": "^0.3.0",
     "react": "^16.8.6",
@@ -57,7 +56,6 @@
     "typescript-styled-plugin": "^0.14.0"
   },
   "scripts": {
-    // MODIFIED: Added NODE_OPTIONS=--openssl-legacy-provider to fix OpenSSL compatibility with Node.js v24
     "start": "NODE_OPTIONS=--openssl-legacy-provider react-app-rewired start",
     "build": "NODE_OPTIONS=--openssl-legacy-provider react-app-rewired build",
     "test": "react-app-rewired test",
@@ -65,7 +63,6 @@
     "analyze": "source-map-explorer 'build/static/js/*.js'"
   },
   "engines": {
-    // MODIFIED: Changed from "<16" to ">=14" to allow Node.js v24 compatibility
     "node": ">=14"
   },
   "eslintConfig": {
